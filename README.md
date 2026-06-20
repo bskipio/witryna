@@ -1,11 +1,11 @@
 # Praca w zespole
 ## Witryna ćwiczeniowa
 **Grupa nasza projektowa**
-- Piotr Brzeziński (kierownik zespołu) 
-- Dominik Lewandowski
-- Mateusz Kopyt
-- Konrad Gościniak
-- Mikołaj Walczak
+- Piotr Brzeziński (kierownik zespołu)  - bskipio
+- Dominik Lewandowski - LeadDominikLewandowski
+- Mateusz Kopyt - kursmateuszkopyt-hub
+- Konrad Gościniak - KonradGosciniak98
+- Mikołaj Walczak - walczak-m66
 
 ## Zasady pracy w repozytorium
  
